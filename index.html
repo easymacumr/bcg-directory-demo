@@ -562,4 +562,13 @@
   table.dir td:empty{display:none}
 }
 </style>
-</body></html>
+<style id="bcg-toc-mobile">
+@media(max-width:640px){
+  .toc-hd{display:none !important}
+  .toc-row{display:flex !important;flex-wrap:wrap;align-items:baseline;column-gap:8px;grid-template-columns:none !important;padding:7px 8px}
+  .toc-row > span:nth-child(3){order:1;flex:1 1 100%;font-weight:600;font-size:.85rem;color:#111}
+  .toc-row > span:nth-child(1){order:2;font-size:.7rem;color:#777}
+  .toc-row > span:nth-child(2){order:3;font-size:.7rem;color:#777}
+  .toc-row > span:nth-child(2)::before{content:"\00b7 "}
+}
+</style></body></html>
