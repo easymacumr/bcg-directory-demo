@@ -542,3 +542,22 @@
   })();
 </script>
 <script>(function(){function ph(){try{var h=Math.max(document.documentElement.scrollHeight,document.body.scrollHeight);parent.postMessage({bcgHeight:h},'*');}catch(e){}}window.addEventListener('load',ph);window.addEventListener('resize',ph);if(window.ResizeObserver){try{new ResizeObserver(ph).observe(document.body);}catch(e){}}setInterval(ph,800);ph();})();</script>
+<style id="bcg-mobile-fix">
+@media(max-width:640px){
+  html,body{overflow-x:hidden}
+  .tscroll{overflow-x:visible !important}
+  table.dir{min-width:0 !important;width:100% !important;border-collapse:collapse}
+  table.dir thead{display:none}
+  table.dir tr{display:block;border-bottom:1px solid #d8d8d8;padding:7px 0}
+  table.dir td{display:block;white-space:normal !important;border:none !important;padding:1px 10px}
+  table.dir td.stu{font-weight:700;font-size:.92rem;margin-bottom:3px}
+  table.dir td:not(.stu)::before{color:#8a8a8a;font-weight:600;font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;margin-right:6px}
+  table.dir td:nth-of-type(2)::before{content:"Phone: "}
+  table.dir td:nth-of-type(3)::before{content:"Email: "}
+  table.dir td:nth-of-type(4)::before{content:"Address: "}
+  table.dir td:nth-of-type(5)::before{content:"City: "}
+  table.dir td:nth-of-type(6)::before{content:"Zip: "}
+  table.dir td:nth-of-type(7)::before{content:"Parents: "}
+  table.dir td:empty{display:none}
+}
+</style>
